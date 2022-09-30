@@ -7,7 +7,7 @@ import com.badlogic.gdx.math.Vector2;
 
 import java.util.Scanner;
 
-public class PlayerListener implements InputProcessor {
+public class KeyboardListener implements InputProcessor {
 
     private final Vector2 motion = new Vector2(0f, 0f);
 
@@ -22,7 +22,7 @@ public class PlayerListener implements InputProcessor {
             Scanner input = new Scanner(System.in);
 
             int choice = -1;
-            while(choice == -1) {
+            while (choice == -1) {
                 System.out.println("********* MENU PAUSE *********\n");
                 System.out.print("1.) Exit \n");
                 System.out.print("2.) Resume\n");
@@ -30,7 +30,7 @@ public class PlayerListener implements InputProcessor {
 
                 choice = input.nextInt();
 
-                switch(choice) {
+                switch (choice) {
 
                     case 1:
                         Gdx.app.exit();
@@ -68,7 +68,7 @@ public class PlayerListener implements InputProcessor {
     @Override
     public boolean keyUp(int keycode) {
         // When releasing the UP, Z, W, DOWN or S keys, the character stops moving vertically.
-        if (keycode == Input.Keys.UP || keycode == Input.Keys.Z || keycode == Input.Keys.W ||keycode == Input.Keys.RIGHT || keycode == Input.Keys.D) {
+        if (keycode == Input.Keys.UP || keycode == Input.Keys.Z || keycode == Input.Keys.W || keycode == Input.Keys.RIGHT || keycode == Input.Keys.D) {
             motion.y = 0f;
             return true;
         }

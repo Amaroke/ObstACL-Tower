@@ -1,4 +1,4 @@
-package com.acl.datas;
+package com.acl.datas.elements;
 
 import com.badlogic.gdx.math.Vector2;
 import com.badlogic.gdx.physics.box2d.Body;
