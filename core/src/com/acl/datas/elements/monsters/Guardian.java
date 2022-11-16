@@ -107,6 +107,11 @@ public class Guardian extends Monster {
         return true;
     }
 
+    @Override
+    public boolean isLich() {
+        return false;
+    }
+
     public Direction getDirection() {
         return direction;
     }
